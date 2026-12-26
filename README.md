@@ -1,4 +1,4 @@
-# ## 1. Stakeholder Identification
+# #1. Stakeholder Identification
 
 | Stakeholder | Role | Responsibilities |
 | :--- | :--- | :--- |
